@@ -5,8 +5,8 @@
 - Added `setUpdateContentText` to change update dialog content text.
 
 
-    setUpdateTitle("Update Title")
-    setUpdateContentText("Update Content Text")
+      setUpdateTitle("Update Title")
+      setUpdateContentText("Update Content Text")
 
 ---
 	
