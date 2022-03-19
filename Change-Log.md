@@ -1,3 +1,6 @@
+## What's in 0.1.3
+- Updated `compileSdkVersion` to 32
+
 
 ## What's in 0.1.2
 
